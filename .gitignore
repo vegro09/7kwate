@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.pyc
+web/dist/
+web/public/audio/
+.DS_Store
+Thumbs.db

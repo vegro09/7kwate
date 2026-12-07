@@ -1,0 +1,112 @@
+{
+  "arabic": [
+    {
+      "id": "abu-altayyib",
+      "name": "أبو الطيب",
+      "description": "فصحى عريقة رصينة — مخصصة للشعر والتراث",
+      "voice": "ar-SA-HamedNeural",
+      "poetry": {
+        "rate": "-12%",
+        "pitch": "-4Hz",
+        "hemistich_pause_ms": 380,
+        "verse_pause_ms": 820
+      },
+      "prose": {
+        "rate": "-4%",
+        "pitch": "-2Hz"
+      }
+    },
+    {
+      "id": "salma",
+      "name": "سلمى",
+      "description": "فصحى هادئة — للأدب والخواطر",
+      "voice": "ar-SA-ZariyahNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "shakir",
+      "name": "شاكر",
+      "description": "نبرة قاهرية دافئة — للروايات والسرد",
+      "voice": "ar-EG-ShakirNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "noor",
+      "name": "نور",
+      "description": "راوية روايات سلسة",
+      "voice": "ar-EG-SalmaNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "hamdan",
+      "name": "حمدان",
+      "description": "نبرة خليجية رصينة",
+      "voice": "ar-AE-HamdanNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "layla",
+      "name": "ليلى",
+      "description": "نبرة شامية هادئة",
+      "voice": "ar-JO-SanaNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    }
+  ],
+  "english": [
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "description": "British Classic — for classic literature",
+      "voice": "en-GB-RyanNeural",
+      "prose": {
+        "rate": "-4%",
+        "pitch": "-2Hz"
+      }
+    },
+    {
+      "id": "clara",
+      "name": "Clara",
+      "description": "British Literary",
+      "voice": "en-GB-SoniaNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "andrew",
+      "name": "Andrew",
+      "description": "American Deep — for non-fiction & novels",
+      "voice": "en-US-AndrewNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    },
+    {
+      "id": "ava",
+      "name": "Ava",
+      "description": "American Warm",
+      "voice": "en-US-AvaNeural",
+      "prose": {
+        "rate": "+0%",
+        "pitch": "+0Hz"
+      }
+    }
+  ]
+}
