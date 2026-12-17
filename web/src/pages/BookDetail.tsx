@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Play, Download, Check, Languages } from "../components/Icons";
 import { Book, Chapter } from "../types";
+import { resolveAudioUrl } from "../utils/audio";
 
 interface BookDetailProps {
   book: Book;
@@ -156,7 +157,7 @@ export const BookDetail: React.FC<BookDetailProps> = ({
   const handleDownloadOffline = async (chapter: Chapter) => {
     try {
       const cache = await caches.open("hakawati-audio-cache");
-      await cache.add(chapter.audioUrl);
+      await cache.add(resolveAudioUrl(chapter.audioUrl));
       setSavedOffline((prev) => ({ ...prev, [chapter.id]: true }));
     } catch {
       // Fallback: browser will cache on playback

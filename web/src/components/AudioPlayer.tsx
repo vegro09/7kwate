@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Play, Pause, RotateCcw, RotateCw, Moon, Volume2 } from "./Icons";
 import { Book, Chapter } from "../types";
+import { resolveAudioUrl } from "../utils/audio";
 
 interface AudioPlayerProps {
   book: Book | null;
@@ -58,7 +59,7 @@ export const AudioPlayer: React.FC<AudioPlayerProps> = ({
     if (!chapter || !book) return;
 
     if (chapter.audioUrl && audio) {
-      audio.src = chapter.audioUrl;
+      audio.src = resolveAudioUrl(chapter.audioUrl);
       audio.playbackRate = SPEEDS[speedIndex];
 
       const saved = storageKey ? localStorage.getItem(storageKey) : null;
